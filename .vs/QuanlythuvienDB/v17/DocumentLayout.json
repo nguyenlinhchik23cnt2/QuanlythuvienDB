@@ -1,0 +1,414 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\do an 2\\QuanlythuvienDB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\views\\shared\\navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\views\\shared\\navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\adminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\adminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\userrolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\userrolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\publisherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\publisherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\librarianscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\librarianscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\finescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\finescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\borrowedscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\borrowedscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\views\\borroweds\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\views\\borroweds\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|d:\\do an 2\\quanlythuviendb\\quanlythuviendb\\models\\borrowed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD6B7471-CFA7-4C0C-8AA0-8F86FF993894}|QuanlythuvienDB\\QuanlythuvienDB.csproj|solutionrelative:quanlythuviendb\\models\\borrowed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuanlythuvienDB\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABoAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T07:36:31.408Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Navbar.cshtml",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Shared\\Navbar.cshtml",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Views\\Shared\\Navbar.cshtml",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Shared\\Navbar.cshtml",
+              "RelativeToolTip": "QuanlythuvienDB\\Views\\Shared\\Navbar.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwEkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:20:30.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\RolesController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T08:02:32.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\StudentsController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T08:03:00.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\BooksController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T14:34:23.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Program.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Program.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Program.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAhwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T13:56:05.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Models\\Book.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Models\\Book.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:27:58.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "QuanlythuvienDB\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T13:55:37.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T13:50:29.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "QuanlythuvienDB\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:53:58.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Models\\Student.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Models\\Student.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Models\\Student.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:49:18.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Views\\Books\\Index.cshtml",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "QuanlythuvienDB\\Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T15:25:13.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PublishersController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\PublishersController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\PublishersController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\PublishersController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\PublishersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T08:00:03.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LibrariansController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\LibrariansController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\LibrariansController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\LibrariansController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\LibrariansController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:58:13.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Books\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Views\\Books\\Create.cshtml",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Books\\Create.cshtml",
+              "RelativeToolTip": "QuanlythuvienDB\\Views\\Books\\Create.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T15:12:31.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Books\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Views\\Books\\Edit.cshtml",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Books\\Edit.cshtml",
+              "RelativeToolTip": "QuanlythuvienDB\\Views\\Books\\Edit.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAgwFYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T15:13:15.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserRolesController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\UserRolesController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\UserRolesController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\UserRolesController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\UserRolesController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T08:04:47.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminsController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\AdminsController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\AdminsController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\AdminsController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\AdminsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T13:59:51.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FinesController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\FinesController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\FinesController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\FinesController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\FinesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:55:37.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:53:02.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BorrowedsController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\BorrowedsController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\BorrowedsController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\BorrowedsController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\BorrowedsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:37:09.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Controllers\\AuthorsController.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T14:32:33.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Borrowed.cs",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Models\\Borrowed.cs",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Models\\Borrowed.cs",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Models\\Borrowed.cs",
+              "RelativeToolTip": "QuanlythuvienDB\\Models\\Borrowed.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:40:14.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Borroweds\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanlythuvienDB\\Views\\Borroweds\\Create.cshtml",
+              "ToolTip": "D:\\do an 2\\QuanlythuvienDB\\QuanlythuvienDB\\Views\\Borroweds\\Create.cshtml",
+              "RelativeToolTip": "QuanlythuvienDB\\Views\\Borroweds\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T07:40:26.02Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
